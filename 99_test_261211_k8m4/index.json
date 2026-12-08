@@ -1,0 +1,35 @@
+{
+  "title": "Examen práctico — investigación de un incidente",
+  "description": "Evaluación de archivos, permisos, integridad, procesos y redes",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Integridad y exploración",
+        "text": "step1/text.md"
+      },
+      {
+        "title": "Usuarios y permisos",
+        "text": "step2/text.md"
+      },
+      {
+        "title": "Proceso y comunicaciones",
+        "text": "step3/text.md"
+      },
+      {
+        "title": "Sockets en escucha",
+        "text": "step4/text.md"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
