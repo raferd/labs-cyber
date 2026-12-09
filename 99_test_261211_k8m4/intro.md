@@ -4,8 +4,12 @@ Una organización investiga una posible alteración de un expediente administrat
 
 Todos los archivos del expediente se encuentran dentro de `/opt/incidente95`.  
 
-Puede consultar los materiales de las prácticas. No modifique las evidencias ni finalice procesos. No necesita instalar nada.
+- Duración prevista: ** 20 minutos**.
+- No hay **CHECK**.
+- No se proporcionan respuestas.
+- No se indican las órdenes exactas.
+- No modifique el contenido de los archivos originales ni finalice procesos.
+- Anote las respuestas a las seis preguntas y contéstelas después en el formulario del examen.
 
-Las preguntas que se plantean han de responderse en el cuestionario de examen (preguntas 1 a 6, ambas incluidas). 
 
 Pulse START para comenzar.
