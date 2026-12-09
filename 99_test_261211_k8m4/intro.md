@@ -4,7 +4,7 @@ Una organización investiga una posible alteración de un expediente administrat
 
 Todos los archivos del expediente se encuentran dentro de `/opt/incidente95`.  
 
-- Duración prevista: ** 20 minutos**.
+- Duración prevista: **20 minutos**.
 - No hay **CHECK**.
 - No se proporcionan respuestas.
 - No se indican las órdenes exactas.
