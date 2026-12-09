@@ -1,6 +1,4 @@
 #!/bin/bash
-set +x
-exec >/dev/null 2>&1
 set -eu
 umask 022
 BASE=/opt/incidente95
