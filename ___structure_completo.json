@@ -11,7 +11,8 @@ en el archivo structure.json
     { "path": "03_lab_GouFl3" },
     { "path": "04-lab-z5h7w4" },
     { "path": "90-examen-k8r2v5"},
-    { "path": "99_test_260918_r4x8n6"}    <- Examen septiembre 2026
+    { "path": "99_test_260918_r4x8n6"},   <- Examen septiembre 2026
+     { "path": "99_test_261211_k8m4" }    <- Examen diciembre 2026
   ]
 }
 
