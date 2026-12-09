@@ -6,4 +6,4 @@ Según los permisos de acceso al archivo expediente.txt, ¿qué cuentas de las t
 ### P3
 Entre los tres archivos del subdirectorio _documentos_, localice el que contiene exactamente la línea «Estado: pendiente». ¿Qué cuenta (usuario) figura como propietaria de ese archivo?
 
-Anote sus respuestas en el formulario y pulse NEXT.
+Anote sus respuestas y pulse NEXT.
