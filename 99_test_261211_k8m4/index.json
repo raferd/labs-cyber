@@ -5,7 +5,6 @@
     "intro": {
       "text": "intro.md",
       "background": "background.sh",
-      "foreground": "foreground.sh"
     },
     "steps": [
       {
