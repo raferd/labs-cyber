@@ -1,6 +1,14 @@
 #!/bin/bash
+set +x
+
 for i in $(seq 1 60); do
-  if [ -f /opt/incidente95/.preparado ]; then echo 'Expediente preparado.'; break; fi
-  sleep 1
+    if [ -f /opt/incidente95/.preparado ]; then
+        clear
+        exit 0
+    fi
+    sleep 1
 done
-if [ ! -f /opt/incidente95/.preparado ]; then echo 'Error de preparación: avise al profesor.' >&2; fi
+
+clear
+echo "Error de inicialización. Avise al profesor."
+exit 1
