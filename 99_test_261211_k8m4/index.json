@@ -1,6 +1,6 @@
 {
   "title": "Investigación de un incidente",
-  "description": "Evaluación de archivos, permisos, integridad, procesos y redes",
+  "description": "",
   "details": {
     "intro": {
       "text": "intro.md",
